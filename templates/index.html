@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoCart</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- PROFILE PANEL -->
+
+<div class="profile-panel" id="profilePanel">
+
+    <div class="profile-header">
+
+
+<img
+src="{{ url_for('static', filename='profile.jpeg') }}"
+class="profile-avatar"
+alt="Profile">
+
+        <h2>Yogi charan</h2>
+
+        <p>charan2828@gmail.com</p>
+
+    </div>
+
+    <div class="profile-stats">
+
+        <div class="stat-box">
+
+            <h3>12</h3>
+
+            <span>Orders</span>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h3>5</h3>
+
+            <span>Wishlist</span>
+
+        </div>
+
+    </div>
+
+    <button class="logout-btn">
+
+        Logout
+
+    </button>
+
+</div>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            NeoCart
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+  
+        <div class="nav-icons">
+            <input type="text"
+placeholder="Search products..."
+id="searchInput">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          <div class="cart-icon" id="cartIcon">
+
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    <span id="cart-count">
+        
+    </span>
+
+</div>
+            <i class="fas fa-user" id="profileIcon"></i>
+        </div>
+
+    </nav>
+<!--Categeries-->
+
+
+
+
+    <!-- HERO SECTION -->
+
+   <section class="hero">
+
+    <div class="glow glow1"></div>
+    <div class="glow glow2"></div>
+
+    <div class="hero-text">
+
+        <span class="tag">
+            AI Powered Shopping
+        </span>
+
+        <h1>
+            Shop The Future <br>
+            In Style
+        </h1>
+
+        <p>
+            Experience luxury shopping with futuristic UI,
+            premium gadgets and smart recommendations
+            powered by artificial intelligence.
+        </p>
+
+        <div class="hero-buttons">
+
+            <button class="primary-btn">
+                Explore Now
+            </button>
+
+            <button class="secondary-btn">
+                View Products
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=1200&auto=format&fit=crop">
+
+    </div>
+
+</section>
+
+<!-- CATEGORY FILTERS -->
+
+<div class="filter-buttons">
+
+    <button class="filter-btn active"
+    data-filter="all">
+
+        All
+
+    </button>
+
+    <button class="filter-btn"
+    data-filter="watch">
+
+        Watches
+
+    </button>
+
+    <button class="filter-btn"
+    data-filter="audio">
+
+        Audio
+
+    </button>
+
+    <button class="filter-btn"
+    data-filter="phone">
+
+        Phones
+
+    </button>
+
+</div>
+
+    <!-- PRODUCTS -->
+
+   <div class="products-grid">
+
+    <div class="product-card"
+
+data-name="watch"
+
+data-title="Smart Watch Pro"
+
+data-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+
+data-description="Premium AI powered smartwatch with futuristic health tracking and luxury design.">
+
+        <span class="product-badge">
+            NEW
+        </span>
+
+        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Smart Watch Pro</h3>
+
+        <p>
+            AI powered futuristic smartwatch with
+            premium health tracking.
+        </p>
+
+        <div class="price-row">
+
+            <h4 class="price">
+    ₹14,999
+</h4>
+
+           <button class="cart-btn"
+data-product="Smart Watch Pro" 
+data-price = "14999">
+
+    Add To Cart
+
+</button>
+
+        </div>
+
+    </div>
+
+
+
+   <div class="product-card"
+
+data-name="audio"
+
+data-title="Neon Headphones"
+
+data-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+
+data-description="Immersive futuristic sound with deep bass and premium comfort.">
+
+        <span class="product-badge">
+            TRENDING
+        </span>
+
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>Neon Headphones</h3>
+
+        <p>
+            Experience immersive futuristic sound
+            with deep bass technology.
+        </p>
+
+        <div class="price-row">
+
+            <h4 class="price">
+    ₹7499
+</h4>
+
+            <button class="cart-btn"
+data-product="Smart Headphones"
+data-price="7499">
+
+    Add To Cart
+
+</button>
+
+        </div>
+
+    </div>
+
+
+
+<div class="product-card"
+
+data-name="phone"
+
+data-title="iPhone Ultra"
+
+data-image="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+
+data-description="Luxury smartphone experience with AI camera and futuristic performance.">
+
+        <span class="product-badge">
+            HOT
+        </span>
+
+        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop">
+
+        <h3>iPhone Ultra</h3>
+
+        <p>
+            Premium smartphone experience with
+            futuristic AI camera features.
+        </p>
+
+        <div class="price-row">
+
+            <h4 class="price">
+    ₹89,999
+</h4>
+
+          <button class="cart-btn"
+data-product="iphone ultra"
+data-price="89999">
+
+    Add To Cart
+
+</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- CART SIDEBAR -->
+<!-- CART SIDEBAR -->
+
+<div class="cart-sidebar"
+id="cartSidebar">
+
+    <div class="cart-header">
+
+        <h2>
+            Your Cart
+        </h2>
+
+        <span id="closeCart">
+            ✖
+        </span>
+
+    </div>
+
+
+
+    <!-- CART ITEMS -->
+
+    <div id="cart-items">
+
+    </div>
+
+
+
+    <!-- TOTAL -->
+
+    <div class="cart-total">
+
+        <h3>
+
+            Total:
+            ₹<span id="total-price">
+
+                0
+
+            </span>
+
+        </h3>
+
+
+<button id="checkoutBtn">
+
+    Proceed To Checkout
+
+</button>
+
+    </div>
+
+</div>
+
+
+    
+
+<!-- PRODUCT MODAL -->
+
+<div class="product-modal" id="productModal">
+
+    <div class="modal-content">
+
+        <span class="close-modal" id="closeModal">
+            ✖
+        </span>
+
+        <img id="modalImage">
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+        <button class="primary-btn"
+id="buyNowBtn">
+
+    Buy Now
+
+</button>
+
+    </div>
+
+</div>
+
+<!-- CHATBOT -->
+
+<div class="chatbot-toggle" id="chatbotToggle">
+
+    💬
+
+</div>
+
+
+
+<div class="chatbot-container" id="chatbotContainer">
+
+    <div class="chat-header">
+
+        <h3>
+            NeoCart AI
+        </h3>
+
+        <span id="closeChatbot">
+            ✖
+        </span>
+
+    </div>
+
+
+
+    <div class="chat-body" id="chatBody">
+
+        <div class="bot-message">
+
+    👋 Welcome to NeoCart AI <br><br>
+
+    What are you looking for today?
+
+</div>
+
+
+
+<div class="quick-options">
+
+    <button class="quick-btn"
+    onclick="quickReply('watch')">
+
+        ⌚ Watches
+
+    </button>
+
+
+
+    <button class="quick-btn"
+    onclick="quickReply('audio')">
+
+        🎧 Audio
+
+    </button>
+
+
+
+    <button class="quick-btn"
+    onclick="quickReply('phone')">
+
+        📱 Mobiles
+
+    </button>
+
+
+
+    <button class="quick-btn"
+    onclick="quickReply('deals')">
+
+        🔥 Best Deals
+
+    </button>
+
+
+
+    <button class="quick-btn"
+    onclick="quickReply('cart')">
+
+        🛒 Cart Help
+
+    </button>
+
+</div>
+
+</div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+
+<!-- CHECKOUT MODAL -->
+
+<div class="checkout-modal"
+id="checkoutModal">
+
+    <div class="checkout-content">
+
+        <span id="closeCheckout">
+
+            ✖
+
+        </span>
+
+
+
+        <h2>
+
+            Checkout
+
+        </h2>
+
+
+
+        <input
+        type="text"
+        placeholder="Full Name">
+
+
+
+        <input
+        type="text"
+        placeholder="Delivery Address">
+
+
+
+        <input
+        type="text"
+        placeholder="Phone Number">
+
+
+
+        <select>
+
+            <option>
+                Cash On Delivery
+            </option>
+
+            <option>
+                UPI Payment
+            </option>
+
+            <option>
+                Credit Card
+            </option>
+
+        </select>
+
+
+
+        <button id="placeOrderBtn">
+
+            Place Order
+
+        </button>
+
+    </div>
+
+</div>
+<div id="successMessage" class="success-message">
+    🎉 Order Placed Successfully!
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
